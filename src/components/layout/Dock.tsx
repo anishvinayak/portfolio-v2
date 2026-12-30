@@ -1,5 +1,4 @@
 import { Download, Github, Home, Linkedin, Mail, Moon, Sun } from 'lucide-react'
-import { CopyEmailButton } from '@/components/ui/CopyEmailButton'
 import { profile } from '@/data/profile'
 import { useThemeToggle } from '@/hooks/useThemeToggle'
 
