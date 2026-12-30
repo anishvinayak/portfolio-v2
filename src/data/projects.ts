@@ -82,7 +82,7 @@ export const projects: Project[] = [
     },
     media: {
       cover: `${projectBase}/snaplink/cover.svg`,
-      screenshots: [`./public/images/snaplink.png`],
+      screenshots: [`/images/snaplink.png`],
     },
     featured: true,
   },
@@ -111,7 +111,7 @@ export const projects: Project[] = [
     },
     media: {
       cover: `${projectBase}/apiflow/cover.svg`,
-      screenshots: [ `./public/images/apiflow.png`],
+      screenshots: [ `/images/apiflow.png`],
     },
     featured: true,
   },
@@ -139,8 +139,8 @@ export const projects: Project[] = [
        github:'https://github.com/anishvinayak/flowledger'
     },
     media: {
-      cover: `${projectBase}/flowledger/cover.svg`,
-      screenshots:  [`./public/images/flowledger.png`],
+      cover: `/images/flowledger.png`,
+      screenshots:  [`/images/flowledger.png`],
     },
     featured: true,
   },

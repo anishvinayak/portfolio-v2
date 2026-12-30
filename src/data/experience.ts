@@ -20,7 +20,7 @@ export const experience: Experience[] = [
     location: 'India',
     startDate: '[June, 2026]',
     endDate: '[August, 2026]',
-    logo: '../public/images/softwizz.png',
+    logo: './images/softwizz.png',
     
 highlights: [
   'Gained practical experience in web development through hands-on training and development tasks.',
