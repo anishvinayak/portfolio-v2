@@ -1,16 +1,16 @@
+
 export const profile = {
-  name: 'Adarsh V. More',
-  imagePath: '/images/profile_pic.JPG',
-  tagline: 'Applied AI fullstack engineer building intelligent systems with LLMs, RAG, and modern web stacks.',
+  name: 'Anish Vinayak',
+  imagePath: '/images/anish.jpg',
+  tagline: 'Backend Engineer building scalable APIs, reliable services, and full-stack applications.',
   availableForWork: true,
-  email: 'adarshv.more18@gmail.com',
-  phone: '+91 90676 84680',
+  email: 'anishkamboj08@gmail.com',
   about:
-    'Applied AI engineer passionate about building intelligent systems that solve real problems. Currently shipping real-time products at Ellenox and building CodeRefyn, an AI-powered GitHub code reviewer using LLMs and RAG. I specialise in LLM integrations, retrieval-augmented generation, and fullstack development with React, Next.js, Node.js, and Python.',
-  resumePath: '/resume/Adarsh_More_Fullstack_Resume.pdf',
+    'Backend-focused software developer pursuing a B.Sc. in Data Science. I build web applications and backend systems using Node.js, TypeScript, Express, Next.js, PostgreSQL, Redis, and Prisma. My projects include API management, URL shortening, financial tracking, and AI-powered GitHub code review. I enjoy solving backend engineering problems and building reliable, production-oriented software.',
+  resumePath: '/resume/Anish_Vinayak_Resume.pdf',
   socials: {
-    github: 'https://github.com/AdarshVMore',
-    linkedin: 'https://linkedin.com/in/adarsh-v-more',
+    github: 'https://github.com/anishvinayak',
+    linkedin:'https://linkedin.com/in/anishvinayak',
   },
 } as const
 

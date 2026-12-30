@@ -16,7 +16,7 @@ function App() {
         <Experience />
         <Skills />
         <Projects />
-        <Awards />
+        {/* <Awards /> */}
         <Education />
       </main>
       <div

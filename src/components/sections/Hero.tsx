@@ -40,7 +40,7 @@ export function Hero() {
             </CopyEmailButton>
           </div>
 
-          <PopReveal immediate delay={120} className="order-1 md:order-2">
+          {/* <PopReveal immediate delay={120} className="order-1 md:order-2">
             <div className="h-16 w-16 shrink-0 overflow-hidden rounded-full bg-muted md:h-40 md:w-40">
               <img
                 src={profile.imagePath}
@@ -48,7 +48,7 @@ export function Hero() {
                 className="h-full w-full object-cover"
               />
             </div>
-          </PopReveal>
+          </PopReveal> */}
         </div>
       </PopReveal>
     </section>

@@ -1,3 +1,4 @@
+
 export type SkillGroup = {
   category: string
   skills: string[]
@@ -5,47 +6,65 @@ export type SkillGroup = {
 
 export const skillGroups: SkillGroup[] = [
   {
-    category: 'Core',
+    category: 'Languages',
+    skills: [
+      'JavaScript',
+      'TypeScript',
+      'SQL',
+      'Python',
+    ],
+  },
+  {
+    category: 'Backend Development',
+    skills: [
+      'Node.js',
+      'Express.js',
+      'REST APIs',
+      'API Design',
+      'Authentication',
+      'JWT',
+      'Webhooks',
+    ],
+  },
+  {
+    category: 'Databases & Caching',
+    skills: [
+      'PostgreSQL',
+      'MongoDB',
+      'Prisma',
+      'Redis',
+      'Database Design',
+      'SQL Queries',
+    ],
+  },
+  {
+    category: 'Frontend Development',
     skills: [
       'React.js',
       'Next.js',
-      'React Native',
-      'Node.js',
-      'TypeScript',
-      'Python',
       'Tailwind CSS',
-      'Zustand',
-      'Redux',
+      'HTML',
+      'CSS',
     ],
   },
   {
-    category: 'AI & GenAI',
+    category: 'Tools & Infrastructure',
     skills: [
-      'LLMs',
-      'OpenAI',
-      'Anthropic',
-      'Gemini',
-      'LangChain',
-      'LangGraph',
-      'RAG',
-      'Vector DBs',
-      'Pinecone',
-      'Evals',
-      'Observability',
-      'LangSmith',
-      'Hugging Face',
-      'Fine-tuning',
-      'Semantic Search',
-      'n8n',
+      'Git',
+      'GitHub',
+      'Docker',
+      'Nginx',
+      'BullMQ',
+      'Postman',
+      'Bun',
     ],
   },
-  
   {
-    category: 'Backend',
-    skills: ['Express', 'MongoDB', 'PostgreSQL', 'Supabase', 'Prisma', 'Redis', 'REST APIs'],
-  },
-  {
-    category: 'DevOps',
-    skills: ['AWS', 'Docker', 'GitHub Actions', 'CI/CD'],
+    category: 'AI Integration',
+    skills: [
+      'LLM Integration',
+      'GitHub API',
+      'AI Code Review',
+    ],
   },
 ]

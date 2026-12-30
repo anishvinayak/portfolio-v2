@@ -16,7 +16,7 @@ export function Projects() {
           subtitle="A few recent ones, click through for demos and code links."
         />
       </PopReveal>
-      <div className="grid grid-cols-1 gap-10 md:grid-cols-2 md:gap-x-8 md:gap-y-12">
+      <div className="grid grid-cols-1 gap-10 md:grid-cols-2 md:gap-x-8 md:gap-y-12 ">
         {projects.map((project, index) => (
           <ProjectCard key={project.id} project={project} index={index} />
         ))}
